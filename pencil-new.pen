@@ -1,0 +1,2475 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "nRD7X",
+      "x": 0,
+      "y": 0,
+      "name": "Dashboard",
+      "clip": true,
+      "width": 402,
+      "fill": "$--bg-page",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "vUeZ0",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "zg0XU",
+              "name": "Header",
+              "width": "fill_container",
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "GmhLG",
+                  "name": "titleGroup",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ag7TW",
+                      "name": "greeting",
+                      "fill": "$--text-primary",
+                      "content": "2월 가계부",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "5Y7oA",
+                      "name": "dateLabel",
+                      "fill": "$--text-secondary",
+                      "content": "2026년 2월",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "akrxo",
+                  "name": "notifBtn",
+                  "width": 44,
+                  "height": 44,
+                  "fill": "$--bg-card",
+                  "cornerRadius": 22,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "P27wz",
+                      "name": "bellIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "bell",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-primary"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "093pR",
+              "name": "Balance Card",
+              "width": "fill_container",
+              "fill": "$--accent-coral",
+              "cornerRadius": 20,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "bfA3d",
+                  "name": "balanceLabel",
+                  "opacity": 0.8,
+                  "fill": "#FFFFFF",
+                  "content": "이번 달 잔액",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "54NPG",
+                  "name": "balanceAmount",
+                  "fill": "#FFFFFF",
+                  "content": "1,247,500원",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 36,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "G73xR",
+                  "name": "balanceSub",
+                  "opacity": 0.7,
+                  "fill": "#FFFFFF",
+                  "content": "지난달 대비 +125,000원",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ziy26",
+              "name": "Metrics Row",
+              "width": "fill_container",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "j82vF",
+                  "name": "Income Card",
+                  "width": "fill_container",
+                  "fill": "$--bg-card",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fRKsj",
+                      "name": "incomeLabel",
+                      "fill": "$--text-tertiary",
+                      "content": "수입",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ACJ4y",
+                      "name": "incomeAmount",
+                      "fill": "$--text-primary",
+                      "content": "3,200,000원",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 22,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "99J2P",
+                      "name": "incomeBadge",
+                      "fill": "$--badge-green-bg",
+                      "cornerRadius": 12,
+                      "gap": 4,
+                      "padding": [
+                        6,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "e2bO5",
+                          "name": "incomeBadgeIcon",
+                          "width": 12,
+                          "height": 12,
+                          "iconFontName": "trending-up",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--accent-green"
+                        },
+                        {
+                          "type": "text",
+                          "id": "6Smy0",
+                          "name": "incomeBadgeText",
+                          "fill": "$--accent-green",
+                          "content": "+12%",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 11,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "TuAQ3",
+                  "name": "Expense Card",
+                  "width": "fill_container",
+                  "fill": "$--bg-card",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "s83gU",
+                      "name": "expenseLabel",
+                      "fill": "$--text-tertiary",
+                      "content": "지출",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gR7Qi",
+                      "name": "expenseAmount",
+                      "fill": "$--text-primary",
+                      "content": "1,952,500원",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 22,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rlMhT",
+                      "name": "expenseBadge",
+                      "fill": "$--badge-red-bg",
+                      "cornerRadius": 12,
+                      "gap": 4,
+                      "padding": [
+                        6,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "9dWsV",
+                          "name": "expenseBadgeIcon",
+                          "width": 12,
+                          "height": 12,
+                          "iconFontName": "trending-down",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--accent-coral"
+                        },
+                        {
+                          "type": "text",
+                          "id": "L0czV",
+                          "name": "expenseBadgeText",
+                          "fill": "$--accent-coral",
+                          "content": "-8%",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 11,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "u5en0",
+              "name": "Category Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "rLRby",
+                  "name": "catHeader",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mYRFJ",
+                      "name": "catTitle",
+                      "fill": "$--text-primary",
+                      "content": "카테고리별 지출",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "K0WHs",
+                      "name": "catSeeAll",
+                      "fill": "$--accent-coral",
+                      "content": "전체보기",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "U4xzt",
+                  "name": "Category Grid",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "evH1t",
+                      "name": "cat1",
+                      "width": "fill_container",
+                      "fill": "$--bg-card",
+                      "cornerRadius": 16,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "hue82",
+                          "name": "cat1Icon",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "#FEF2F2",
+                          "cornerRadius": 20,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "esfy2",
+                              "name": "cat1IconInner",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "utensils",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-coral"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "DSg7j",
+                          "name": "cat1Name",
+                          "fill": "$--text-primary",
+                          "content": "식비",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "yNIpa",
+                          "name": "cat1Amount",
+                          "fill": "$--text-tertiary",
+                          "content": "582,000",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 11,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bY0Xc",
+                      "name": "cat2",
+                      "width": "fill_container",
+                      "fill": "$--bg-card",
+                      "cornerRadius": 16,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "TMugU",
+                          "name": "cat2Icon",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "#F0F5FF",
+                          "cornerRadius": 20,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "tqYmI",
+                              "name": "cat2IconInner",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "bus",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-indigo"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "r1x73",
+                          "name": "cat2Name",
+                          "fill": "$--text-primary",
+                          "content": "교통",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "TurNa",
+                          "name": "cat2Amount",
+                          "fill": "$--text-tertiary",
+                          "content": "245,000",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 11,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yIkZF",
+                      "name": "cat3",
+                      "width": "fill_container",
+                      "fill": "$--bg-card",
+                      "cornerRadius": 16,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "C0psc",
+                          "name": "cat3Icon",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "#FFFBEB",
+                          "cornerRadius": 20,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "xBRz7",
+                              "name": "cat3IconInner",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "shopping-bag",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-yellow"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "nV9Zo",
+                          "name": "cat3Name",
+                          "fill": "$--text-primary",
+                          "content": "쇼핑",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Tdtzm",
+                          "name": "cat3Amount",
+                          "fill": "$--text-tertiary",
+                          "content": "389,000",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 11,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "W6sCG",
+                      "name": "cat4",
+                      "width": "fill_container",
+                      "fill": "$--bg-card",
+                      "cornerRadius": 16,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bFqGE",
+                          "name": "cat4Icon",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "#F0FDF4",
+                          "cornerRadius": 20,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "MSrEl",
+                              "name": "cat4IconInner",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "house",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-green"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "rpCP5",
+                          "name": "cat4Name",
+                          "fill": "$--text-primary",
+                          "content": "주거",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "RhQRW",
+                          "name": "cat4Amount",
+                          "fill": "$--text-tertiary",
+                          "content": "736,500",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 11,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lOYJK",
+              "name": "Recent Transactions",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "yaoYu",
+                  "name": "txHeader",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "53SMA",
+                      "name": "txTitle",
+                      "fill": "$--text-primary",
+                      "content": "최근 거래",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EqeAU",
+                      "name": "txSeeAll",
+                      "fill": "$--accent-coral",
+                      "content": "전체보기",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EswLL",
+                  "name": "Transaction List",
+                  "width": "fill_container",
+                  "fill": "$--bg-card",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "VrXTN",
+                      "name": "tx1",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "padding": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "AdbHX",
+                          "name": "tx1Icon",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "#FEF2F2",
+                          "cornerRadius": 20,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "VgzBg",
+                              "name": "tx1IconInner",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "coffee",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-coral"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "BJDnL",
+                          "name": "tx1Info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "4dRpP",
+                              "name": "tx1Name",
+                              "fill": "$--text-primary",
+                              "content": "스타벅스",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "OZOXp",
+                              "name": "tx1Date",
+                              "fill": "$--text-tertiary",
+                              "content": "오늘 · 식비",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "H4AgN",
+                          "name": "tx1Amount",
+                          "fill": "$--accent-coral",
+                          "content": "-5,500원",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "uhhwo",
+                      "name": "div1",
+                      "fill": "$--border-subtle",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PBUK6",
+                      "name": "tx2",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "padding": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "SdotY",
+                          "name": "tx2Icon",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "#F0F5FF",
+                          "cornerRadius": 20,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "DOkga",
+                              "name": "tx2IconInner",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "train-front",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-indigo"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cYgZR",
+                          "name": "tx2Info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bV4Lz",
+                              "name": "tx2Name",
+                              "fill": "$--text-primary",
+                              "content": "지하철 충전",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "qhdKh",
+                              "name": "tx2Date",
+                              "fill": "$--text-tertiary",
+                              "content": "어제 · 교통",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "sG7lS",
+                          "name": "tx2Amount",
+                          "fill": "$--accent-coral",
+                          "content": "-50,000원",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "KcpPU",
+                      "name": "div2",
+                      "fill": "$--border-subtle",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HDCTm",
+                      "name": "tx3",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "padding": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "JmHCn",
+                          "name": "tx3Icon",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "#F0FDF4",
+                          "cornerRadius": 20,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "5VGoD",
+                              "name": "tx3IconInner",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "banknote",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-green"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tdWaK",
+                          "name": "tx3Info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nxmjy",
+                              "name": "tx3Name",
+                              "fill": "$--text-primary",
+                              "content": "급여",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "AFv6M",
+                              "name": "tx3Date",
+                              "fill": "$--text-tertiary",
+                              "content": "2월 15일 · 수입",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "0JbEn",
+                          "name": "tx3Amount",
+                          "fill": "$--accent-green",
+                          "content": "+3,200,000원",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "hlli0",
+          "name": "Tab Bar",
+          "width": "fill_container",
+          "height": 80,
+          "fill": "$--bg-page",
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "top": 1
+            },
+            "fill": "$--border-subtle"
+          },
+          "padding": [
+            12,
+            32,
+            24,
+            32
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "tsVOU",
+              "name": "tab1",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "PRFvo",
+                  "name": "tab1Icon",
+                  "width": 22,
+                  "height": 22,
+                  "iconFontName": "house",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--accent-coral"
+                },
+                {
+                  "type": "text",
+                  "id": "LVVHv",
+                  "name": "tab1Label",
+                  "fill": "$--accent-coral",
+                  "content": "홈",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 10,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "F60xc",
+              "name": "tab2",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "sadzN",
+                  "name": "tab2Icon",
+                  "width": 22,
+                  "height": 22,
+                  "iconFontName": "list",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-disabled"
+                },
+                {
+                  "type": "text",
+                  "id": "0cWFq",
+                  "name": "tab2Label",
+                  "fill": "$--text-disabled",
+                  "content": "거래",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 10,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "F3mJ1",
+              "name": "tab3",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "4pbEW",
+                  "name": "tab3Btn",
+                  "width": 48,
+                  "height": 48,
+                  "fill": "$--accent-coral",
+                  "cornerRadius": 24,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "M1C5O",
+                      "name": "tab3Icon",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "plus",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "eSomV",
+              "name": "tab4",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "iougb",
+                  "name": "tab4Icon",
+                  "width": 22,
+                  "height": 22,
+                  "iconFontName": "chart-no-axes-column-increasing",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-disabled"
+                },
+                {
+                  "type": "text",
+                  "id": "6tuUA",
+                  "name": "tab4Label",
+                  "fill": "$--text-disabled",
+                  "content": "통계",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 10,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "yLfjr",
+              "name": "tab5",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "nDyws",
+                  "name": "tab5Icon",
+                  "width": 22,
+                  "height": 22,
+                  "iconFontName": "settings",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-disabled"
+                },
+                {
+                  "type": "text",
+                  "id": "0gkwX",
+                  "name": "tab5Label",
+                  "fill": "$--text-disabled",
+                  "content": "설정",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 10,
+                  "fontWeight": "500"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "JPZeJ",
+      "x": 502,
+      "y": 0,
+      "name": "Transaction List",
+      "clip": true,
+      "width": 402,
+      "fill": "$--bg-page",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "MX6mv",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "ZzMAb",
+              "name": "txPageHeader",
+              "width": "fill_container",
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "lxg9w",
+                  "name": "txPageTitle",
+                  "fill": "$--text-primary",
+                  "content": "거래 내역",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 28,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "89vBb",
+                  "name": "txFilterBtn",
+                  "width": 44,
+                  "height": 44,
+                  "fill": "$--bg-card",
+                  "cornerRadius": 22,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "bPhEq",
+                      "name": "txFilterIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "sliders-horizontal",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-primary"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "8ygsM",
+              "name": "searchBar",
+              "width": "fill_container",
+              "height": 48,
+              "fill": "$--bg-card",
+              "cornerRadius": 24,
+              "gap": 12,
+              "padding": [
+                0,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "gVTOf",
+                  "name": "searchIcon",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "search",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-tertiary"
+                },
+                {
+                  "type": "text",
+                  "id": "a6PAK",
+                  "name": "searchPlaceholder",
+                  "fill": "$--text-tertiary",
+                  "content": "거래 검색...",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TARKB",
+              "name": "segCtrl",
+              "width": "fill_container",
+              "height": 44,
+              "fill": "$--bg-card",
+              "cornerRadius": 22,
+              "padding": 4,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "AEbfa",
+                  "name": "segActive",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "9rzMj",
+                      "name": "segActiveText",
+                      "fill": "$--text-primary",
+                      "content": "전체",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Ix8TR",
+                  "name": "segInactive1",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Cy4Mz",
+                      "name": "segInactive1Text",
+                      "fill": "$--text-tertiary",
+                      "content": "수입",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BvXX7",
+                  "name": "segInactive2",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "U16NM",
+                      "name": "segInactive2Text",
+                      "fill": "$--text-tertiary",
+                      "content": "지출",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "0A0Jh",
+              "name": "Today Group",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "qnZoO",
+                  "name": "dayLabel1",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YS79c",
+                      "name": "dayText1",
+                      "fill": "$--text-secondary",
+                      "content": "오늘 · 2월 18일",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QHD9b",
+                      "name": "dayTotal1",
+                      "fill": "$--accent-coral",
+                      "content": "-55,500원",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hclC2",
+                  "name": "dayList1",
+                  "width": "fill_container",
+                  "fill": "$--bg-card",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qffDZ",
+                      "name": "r1",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "padding": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "csjiR",
+                          "name": "r1Ic",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "#FEF2F2",
+                          "cornerRadius": 20,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "klGah",
+                              "name": "r1IcI",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "coffee",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-coral"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gxKpt",
+                          "name": "r1Info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Bvn8z",
+                              "name": "r1N",
+                              "fill": "$--text-primary",
+                              "content": "스타벅스",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "mPCzf",
+                              "name": "r1D",
+                              "fill": "$--text-tertiary",
+                              "content": "10:30 AM · 신용카드",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "VM7cs",
+                          "name": "r1A",
+                          "fill": "$--accent-coral",
+                          "content": "-5,500원",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "OBZXq",
+                      "name": "dv1",
+                      "fill": "$--border-subtle",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mkK70",
+                      "name": "r2",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "padding": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "BqkSQ",
+                          "name": "r2Ic",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "#FEF2F2",
+                          "cornerRadius": 20,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "5Es3X",
+                              "name": "r2IcI",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "utensils",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-coral"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "EjFPI",
+                          "name": "r2Info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GXHZr",
+                              "name": "r2N",
+                              "fill": "$--text-primary",
+                              "content": "김밥천국",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DSa1f",
+                              "name": "r2D",
+                              "fill": "$--text-tertiary",
+                              "content": "12:15 PM · 현금",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "ybvcy",
+                          "name": "r2A",
+                          "fill": "$--accent-coral",
+                          "content": "-8,000원",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "Imq6G",
+                      "name": "dv2",
+                      "fill": "$--border-subtle",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "E0rtJ",
+                      "name": "r3",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "padding": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "CCMg3",
+                          "name": "r3Ic",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "#FFFBEB",
+                          "cornerRadius": 20,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "ZHdWB",
+                              "name": "r3IcI",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "shopping-bag",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-yellow"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jPFgd",
+                          "name": "r3Info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "mSr9l",
+                              "name": "r3N",
+                              "fill": "$--text-primary",
+                              "content": "다이소",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "9u4qQ",
+                              "name": "r3D",
+                              "fill": "$--text-tertiary",
+                              "content": "3:40 PM · 체크카드",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "hfBin",
+                          "name": "r3A",
+                          "fill": "$--accent-coral",
+                          "content": "-42,000원",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "d5w5D",
+              "name": "Yesterday Group",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "URPGf",
+                  "name": "dayLabel2",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DwHzX",
+                      "name": "dayText2",
+                      "fill": "$--text-secondary",
+                      "content": "어제 · 2월 17일",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gzHZA",
+                      "name": "dayTotal2",
+                      "fill": "$--accent-green",
+                      "content": "+3,150,000원",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XUohx",
+                  "name": "dayList2",
+                  "width": "fill_container",
+                  "fill": "$--bg-card",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "4vvN9",
+                      "name": "r4",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "padding": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "EfD2R",
+                          "name": "r4Ic",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "#F0FDF4",
+                          "cornerRadius": 20,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "u1Gs2",
+                              "name": "r4IcI",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "banknote",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-green"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "FyQbA",
+                          "name": "r4Info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "4NEbK",
+                              "name": "r4N",
+                              "fill": "$--text-primary",
+                              "content": "급여",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "kvqUc",
+                              "name": "r4D",
+                              "fill": "$--text-tertiary",
+                              "content": "9:00 AM · 계좌이체",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "c5h6b",
+                          "name": "r4A",
+                          "fill": "$--accent-green",
+                          "content": "+3,200,000원",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "9AVxv",
+                      "name": "dvY1",
+                      "fill": "$--border-subtle",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EhUef",
+                      "name": "r5",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "padding": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "byKFm",
+                          "name": "r5Ic",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "#F0F5FF",
+                          "cornerRadius": 20,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "pikLd",
+                              "name": "r5IcI",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "train-front",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-indigo"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gpXEP",
+                          "name": "r5Info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "LbXhz",
+                              "name": "r5N",
+                              "fill": "$--text-primary",
+                              "content": "지하철 충전",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "thGZJ",
+                              "name": "r5D",
+                              "fill": "$--text-tertiary",
+                              "content": "8:20 AM · 체크카드",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "jpcKJ",
+                          "name": "r5A",
+                          "fill": "$--accent-coral",
+                          "content": "-50,000원",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "oA8VN",
+          "name": "Tab Bar",
+          "width": "fill_container",
+          "height": 80,
+          "fill": "$--bg-page",
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "top": 1
+            },
+            "fill": "$--border-subtle"
+          },
+          "padding": [
+            12,
+            32,
+            24,
+            32
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "JxvnJ",
+              "name": "t2b1",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "wd4wZ",
+                  "name": "t2b1Ic",
+                  "width": 22,
+                  "height": 22,
+                  "iconFontName": "house",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-disabled"
+                },
+                {
+                  "type": "text",
+                  "id": "Eaiv3",
+                  "name": "t2b1Lb",
+                  "fill": "$--text-disabled",
+                  "content": "홈",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 10,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "k3fob",
+              "name": "t2b2",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "1GAnM",
+                  "name": "t2b2Ic",
+                  "width": 22,
+                  "height": 22,
+                  "iconFontName": "list",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--accent-coral"
+                },
+                {
+                  "type": "text",
+                  "id": "IJQks",
+                  "name": "t2b2Lb",
+                  "fill": "$--accent-coral",
+                  "content": "거래",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 10,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "3t90c",
+              "name": "t2b3",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "1aDzv",
+                  "name": "t2b3Btn",
+                  "width": 48,
+                  "height": 48,
+                  "fill": "$--accent-coral",
+                  "cornerRadius": 24,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "dRXjP",
+                      "name": "t2b3Ic",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "plus",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "o3IMe",
+              "name": "t2b4",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "m8cgs",
+                  "name": "t2b4Ic",
+                  "width": 22,
+                  "height": 22,
+                  "iconFontName": "chart-no-axes-column-increasing",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-disabled"
+                },
+                {
+                  "type": "text",
+                  "id": "QvJ34",
+                  "name": "t2b4Lb",
+                  "fill": "$--text-disabled",
+                  "content": "통계",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 10,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "2ieCT",
+              "name": "t2b5",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "ZAIDY",
+                  "name": "t2b5Ic",
+                  "width": 22,
+                  "height": 22,
+                  "iconFontName": "settings",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-disabled"
+                },
+                {
+                  "type": "text",
+                  "id": "4dWd1",
+                  "name": "t2b5Lb",
+                  "fill": "$--text-disabled",
+                  "content": "설정",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 10,
+                  "fontWeight": "500"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "6y5QZ",
+      "x": 1004,
+      "y": 0,
+      "name": "Add Transaction",
+      "clip": true,
+      "width": 402,
+      "fill": "$--bg-page",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "YcN5s",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 56,
+          "padding": [
+            0,
+            24
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "TRcdq",
+              "name": "backBtn",
+              "width": 40,
+              "height": 40,
+              "cornerRadius": 20,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "agE2H",
+                  "name": "backIcon",
+                  "width": 22,
+                  "height": 22,
+                  "iconFontName": "x",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-primary"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "QTwxW",
+              "name": "addTitle",
+              "fill": "$--text-primary",
+              "content": "거래 추가",
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 18,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "lNdDR",
+              "name": "addSpacer",
+              "width": 40,
+              "height": 40
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "6CoJV",
+          "name": "Form Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "Wrjm4",
+              "name": "typeSeg",
+              "width": "fill_container",
+              "height": 48,
+              "fill": "$--bg-card",
+              "cornerRadius": 24,
+              "padding": 4,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "0Ba7h",
+                  "name": "typeExpense",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$--accent-coral",
+                  "cornerRadius": 20,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ifBrF",
+                      "name": "typeExpenseText",
+                      "fill": "#FFFFFF",
+                      "content": "지출",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "2t2KB",
+                  "name": "typeIncome",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 20,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "hERN7",
+                      "name": "typeIncomeText",
+                      "fill": "$--text-tertiary",
+                      "content": "수입",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1J6Ds",
+                  "name": "typeTransfer",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 20,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jaevf",
+                      "name": "typeTransferText",
+                      "fill": "$--text-tertiary",
+                      "content": "이체",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zy5vY",
+              "name": "amountSection",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": [
+                16,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "J2J3K",
+                  "name": "amountLabel",
+                  "fill": "$--text-secondary",
+                  "content": "얼마를 사용했나요?",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "znbbo",
+                  "name": "amountValue",
+                  "fill": "$--text-primary",
+                  "content": "₩ 0",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 48,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 1,
+                  "id": "LapC9",
+                  "name": "amountLine",
+                  "fill": "$--accent-coral",
+                  "width": 200,
+                  "height": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "tz8dT",
+              "name": "formFields",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "UPhO0",
+                  "name": "field1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "S7aQN",
+                      "name": "field1Label",
+                      "fill": "$--text-secondary",
+                      "content": "카테고리",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LR2zq",
+                      "name": "field1Input",
+                      "width": "fill_container",
+                      "height": 48,
+                      "fill": "$--bg-card",
+                      "cornerRadius": 16,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "h4x7K",
+                          "name": "field1Value",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "0tuCL",
+                              "name": "field1Icon",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "utensils",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-coral"
+                            },
+                            {
+                              "type": "text",
+                              "id": "kVSz2",
+                              "name": "field1Text",
+                              "fill": "$--text-primary",
+                              "content": "식비",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "GAEXU",
+                          "name": "field1Arrow",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "chevron-right",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-tertiary"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aFdYg",
+                  "name": "field2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xCGrK",
+                      "name": "field2Label",
+                      "fill": "$--text-secondary",
+                      "content": "날짜",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pigUP",
+                      "name": "field2Input",
+                      "width": "fill_container",
+                      "height": 48,
+                      "fill": "$--bg-card",
+                      "cornerRadius": 16,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "8r3u1",
+                          "name": "field2Value",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "FwygA",
+                              "name": "field2Icon",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "calendar",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-indigo"
+                            },
+                            {
+                              "type": "text",
+                              "id": "HzUE6",
+                              "name": "field2Text",
+                              "fill": "$--text-primary",
+                              "content": "2026년 2월 18일",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "tBKME",
+                          "name": "field2Arrow",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "chevron-right",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-tertiary"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "r8itL",
+                  "name": "field3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uTayD",
+                      "name": "field3Label",
+                      "fill": "$--text-secondary",
+                      "content": "결제 수단",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hvUnH",
+                      "name": "field3Input",
+                      "width": "fill_container",
+                      "height": 48,
+                      "fill": "$--bg-card",
+                      "cornerRadius": 16,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "u40wd",
+                          "name": "field3Value",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "RX87Q",
+                              "name": "field3Icon",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "credit-card",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--accent-green"
+                            },
+                            {
+                              "type": "text",
+                              "id": "02YUV",
+                              "name": "field3Text",
+                              "fill": "$--text-primary",
+                              "content": "신용카드",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "YyrMZ",
+                          "name": "field3Arrow",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "chevron-right",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-tertiary"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "u0azq",
+                  "name": "field4",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GXUn0",
+                      "name": "field4Label",
+                      "fill": "$--text-secondary",
+                      "content": "메모",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "dYO3Z",
+                      "name": "field4Input",
+                      "width": "fill_container",
+                      "height": 80,
+                      "fill": "$--bg-card",
+                      "cornerRadius": 16,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qZim6",
+                          "name": "field4Placeholder",
+                          "fill": "$--text-tertiary",
+                          "content": "메모를 입력하세요...",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "i7Vc7",
+              "name": "saveBtn",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "$--accent-coral",
+              "cornerRadius": 28,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "j8yWt",
+                  "name": "saveBtnText",
+                  "fill": "#FFFFFF",
+                  "content": "저장하기",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "--accent-coral": {
+      "type": "color",
+      "value": "#FF6B6B"
+    },
+    "--accent-green": {
+      "type": "color",
+      "value": "#22C55E"
+    },
+    "--accent-indigo": {
+      "type": "color",
+      "value": "#6366F1"
+    },
+    "--accent-yellow": {
+      "type": "color",
+      "value": "#FCD34D"
+    },
+    "--badge-green-bg": {
+      "type": "color",
+      "value": "#F0FDF4"
+    },
+    "--badge-red-bg": {
+      "type": "color",
+      "value": "#FEF2F2"
+    },
+    "--bg-card": {
+      "type": "color",
+      "value": "#F6F7F8"
+    },
+    "--bg-page": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "--border-empty": {
+      "type": "color",
+      "value": "#E5E7EB"
+    },
+    "--border-subtle": {
+      "type": "color",
+      "value": "#F3F4F6"
+    },
+    "--font-body": {
+      "type": "string",
+      "value": "DM Sans"
+    },
+    "--font-display": {
+      "type": "string",
+      "value": "Bricolage Grotesque"
+    },
+    "--text-primary": {
+      "type": "color",
+      "value": "#1A1A1A"
+    },
+    "--text-secondary": {
+      "type": "color",
+      "value": "#6B7280"
+    },
+    "--text-tertiary": {
+      "type": "color",
+      "value": "#9CA3AF"
+    },
+    "--text-disabled": {
+      "type": "color",
+      "value": "#D1D5DB"
+    }
+  }
+}
